@@ -1,15 +1,17 @@
-# dna_gc_calculator
-A Python project to calculate GC percentage of a DNA sequence
+# DNA Analyzer
+A Python project to analyze a DNA sequence
 
 ## What it does
 - Takes a DNA sequence as input
-- Counts G and C
-- Calculates GC Percentage
-- Tells Low GC, Normal GC, High GC
+- Counts A, T, G and C with full forms
+- Calculates GC percentage and tells Low, Normal or High GC
+- Finds reverse complement
+- Compares with a normal sequence and shows Need to Check if abnormal
+- Handles abort, exit and wrong input without crashing
 
 ## Example
-- input:ATGCATGC
-- output:50.0-Normal GC
+- Input: ATGCATGC
+- Output: GC Percentage 50.0%, Normal GC
 
 ## Tools used
- Python, Jupyter Notebook
+Python, Jupyter Notebook
